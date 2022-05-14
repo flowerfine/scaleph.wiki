@@ -1,1 +1,1 @@
-Welcom to Breeze wiki!
+Welcome to Breeze wiki!
