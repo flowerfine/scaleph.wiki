@@ -1,3 +1,5 @@
 Welcome to the breeze wiki!
-## quick start
-## documentation
+# English
+
+# 中文
+
