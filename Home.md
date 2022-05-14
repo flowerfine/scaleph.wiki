@@ -1,5 +1,5 @@
 Welcome to the breeze wiki!
-# English
+## English
 
-# 中文
+## 中文
 
