@@ -1,1 +1,1 @@
-Welcome to Breeze wiki!
+Welcome to Scaleph wiki!
