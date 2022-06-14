@@ -25,15 +25,50 @@ session，per-job，application
 
 ### 集群
 
-#### 资源管理。
+#### 资源管理
 
-standalone，yarn，native kubernetes 下所需要的资源信息。
+管理 Standalone，YARN，Native kubernetes 资源模式下所需要的资源连接信息。
 
-如 yarn 模式下需要的 hadoop 配置信息，native kubernetes 模式下需要的 kubeconfig 和 context 信息。
+* YARN。需要通过 `HADOOP_HOME` 或 `HADOOP_CONF_DIR` 配置 hadoop 连接地址。
+* Native Kubernetes。需提供 kubeconfig 文件信息连接到 kubernetes。
+
+除了配置文件，flink 也支持一些通用的配置信息来代替 `core-site.xml` 和 `hdfs-site.xml` 等配置文件中的内容
+
+* [YARN](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#yarn)
+* [Kubernetes](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#kubernetes)
+
+资源管理功能如下：
+
+* 资源列表
+* 上传资源
+* 下载资源
+* 删除资源
 
 #### 配置管理
 
-集群的配置信息。如 checkpoint，savepoint，state backends，ha，resource
+除了配置文件，flink 也支持一些通用的配置信息来代替 `core-site.xml` 和 `hdfs-site.xml` 等配置文件中的内容：
+
+* [YARN](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#yarn)
+* [Kubernetes](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#kubernetes)
+
+除了上面 YARN 或 Kubernetes 相关的信息外，还可以配置：
+
+* [Checkpointing](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#checkpointing)
+* [Checkpoints and State Backends](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#checkpoints-and-state-backends)
+* [High Availability](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#high-availability)
+* [Fault Tolerance](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#fault-tolerance)
+* [Memory Configuration](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#memory-configuration)
+* [Execution](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#execution)
+* [Pipeline](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#pipeline)
+* [Metrics](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#metrics)
+* [JVM and Logging Options](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#jvm-and-logging-options)
+
+配置管理功能如下：
+
+* 配置列表
+* 添加配置
+* 修改配置
+* 删除配置
 
 #### 集群管理
 
