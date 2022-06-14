@@ -9,21 +9,7 @@
 
 ## 集群和任务
 
-集群根据资源和部署方式
-
-standalone，yarn，native kubernetes
-
-session，per-job，application
-
-集群状态。运行中，停止
-
-集群配置和根据实例拉起的集群
-
-任务信息：配置，jar，sql+udf
-
-任务实例。
-
-### 集群
+### 集群功能
 
 #### 资源管理
 
@@ -72,11 +58,24 @@ session，per-job，application
 
 #### 集群管理
 
-根据资源，部署模式和配置信息，拉起一个集群，关闭集群等
+flink 支持多种资源编排框架和部署模式，功能如下：
 
-## 配置管理
+| resource          | Session | Per-Job        | Application |
+| ----------------- | ------- | -------------- | ----------- |
+| Standalone        | 支持    | 不支持         | 支持        |
+| YARN              | 支持    | 支持（已废弃） | 支持        |
+| Native Kubernetes | 支持    | 不支持         | 支持        |
 
-管理功能。支持版本管理
+集群的功能需要能够适配多种资源编排框架和部署模式。
+
+* 创建 session 集群。支持 YARN 和 Native Kubernetes。
+* 集群状态监控。
+
+### 任务功能
+
+#### 配置管理
+
+任务级别的配置管理功能。支持模板配置。
 
 * 新增配置。支持默认配置
 * 修改配置。
@@ -89,7 +88,9 @@ session，per-job，application
 * ha，重启
 * 日志
 
-## jar 任务管理
+#### jar 任务管理
+
+支持版本管理
 
 * 创建任务
 * 修改任务
@@ -98,5 +99,10 @@ session，per-job，application
 * savepoint。创建，销毁
 * 删除任务
 
-## sql 任务管理
+#### sql 任务管理
 
+待定
+
+#### udf 管理
+
+待定
