@@ -23,6 +23,22 @@ session，per-job，application
 
 任务实例。
 
+### 集群
+
+#### 资源管理。
+
+standalone，yarn，native kubernetes 下所需要的资源信息。
+
+如 yarn 模式下需要的 hadoop 配置信息，native kubernetes 模式下需要的 kubeconfig 和 context 信息。
+
+#### 配置管理
+
+集群的配置信息。如 checkpoint，savepoint，state backends，ha，resource
+
+#### 集群管理
+
+根据资源，部署模式和配置信息，拉起一个集群，关闭集群等
+
 ## 配置管理
 
 管理功能。支持版本管理
