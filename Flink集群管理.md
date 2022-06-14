@@ -7,6 +7,22 @@
 * 上传 release
 * 下载 release
 
+## 集群和任务
+
+集群根据资源和部署方式
+
+standalone，yarn，native kubernetes
+
+session，per-job，application
+
+集群状态。运行中，停止
+
+集群配置和根据实例拉起的集群
+
+任务信息：配置，jar，sql+udf
+
+任务实例。
+
 ## 配置管理
 
 管理功能。支持版本管理
