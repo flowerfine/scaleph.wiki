@@ -58,3 +58,13 @@ CoreOptions#FLINK_HS_JVM_OPTIONS
 CoreOptions#FLINK_CLI_JVM_OPTIONS
 ```
 
+## 内存参数
+
+合理分配 flink 在 JVM 上的内存使用可以提高工作负载，减少系统陷入 OOM 的风险。
+
+详细信息参考 [Set up Flink’s Process Memory](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/memory/mem_setup/#set-up-flinks-process-memory)
+
+注意：内存参数的调整也会受到 jvm 参数的影响。
+
+## checkpoint，state backends and savepoints
+
