@@ -31,3 +31,30 @@ KubernetesConfigOptions#HADOOP_CONF_CONFIG_MAP
 
 ## log
 
+为了不让系统运行在黑盒状态下，用户无法查看系统内部运行细节的尴尬场景下，可观测性的重要性越来越高。
+
+flink 的 web ui 是可以直接查看 flink 集群节点的运行日志的，这种方式相比流行的 ELK 系统来说，就少了日志检索的功能，另外当集群运行在 YARN 或 Kubernetes 中，集群崩溃日志信息也会跟着丢失。
+
+采集 flink 集群日志信息也成为 flink 基础设施运维的重要一环。
+
+下面 2 个参数只支持对应的环境变量，定义只是为了说明。
+
+```
+CoreOptions#FLINK_LOG_DIR
+CoreOptions#FLINK_LOG_MAX
+```
+
+而主要改变 flink 日志输出的手段还是修改位于 `$FLINK_HOME/conf` 的日志配置文件。
+
+## jvm 参数
+
+flink 使用 java 语言实现，运行在 JVM 上，调整 flink 组件在 JVM 上的运行参数是有必要的
+
+```
+CoreOptions#FLINK_JVM_OPTIONS
+CoreOptions#FLINK_JM_JVM_OPTIONS
+CoreOptions#FLINK_TM_JVM_OPTIONS
+CoreOptions#FLINK_HS_JVM_OPTIONS
+CoreOptions#FLINK_CLI_JVM_OPTIONS
+```
+
