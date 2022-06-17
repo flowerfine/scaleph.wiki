@@ -69,7 +69,22 @@ flink 支持多种资源编排框架和部署模式，功能如下：
 集群的功能需要能够适配多种资源编排框架和部署模式。
 
 * 创建 session 集群。支持 YARN 和 Native Kubernetes。
+* 提供 Session 和 Application 模式配置。支持 YARN 和 Native Kubernetes。
 * 集群状态监控。
+
+#### 集群功能总结
+
+* flink release 管理。管理 flink 各个 release 版本的发行包，以支持创建集群实例
+  * 列表，上传，下载，删除，以及直接从 https://archive.apache.org/dist 加载。
+* 配置文件管理。管理创建集群所需要的 hadoop 配置文件，如 `core-site.xml`。
+  * 列表，上传，下载，删除
+* 集群配置管理
+  * 重要配置
+    * flink 版本和对应的 release 包
+    * 配置文件。hadoop 的 `core-site.xml` 和 `hdfs-site.xml`，Kubernetes 的 kubeconfig，Stanadlone 包含集群 `rest.address` 和 `rest.port` 等必要连接信息的 `flink-conf.yaml`
+    * 自定义配置
+  * 列表，新增，修改，删除
+* 集群实例管理
 
 ### 任务功能
 
