@@ -81,7 +81,7 @@ flink 支持多种资源编排框架和部署模式，功能如下：
 * 集群配置管理
   * 重要配置
     * flink 版本和对应的 release 包
-    * 配置文件。hadoop 的 `core-site.xml` 和 `hdfs-site.xml`，Kubernetes 的 kubeconfig，Stanadlone 包含集群 `rest.address` 和 `rest.port` 等必要连接信息的 `flink-conf.yaml`
+    * 配置文件。hadoop 的 `core-site.xml` 和 `hdfs-site.xml`，Kubernetes 的 kubeconfig，Standalone 包含集群 `rest.address` 和 `rest.port` 等必要连接信息的 `flink-conf.yaml`
     * 自定义配置
   * 列表，新增，修改，删除
 * 集群实例管理
