@@ -66,5 +66,68 @@ CoreOptions#FLINK_CLI_JVM_OPTIONS
 
 注意：内存参数的调整也会受到 jvm 参数的影响。
 
-## checkpoint，state backends and savepoints
+## HA 参数
+
+JobManager 高可用配置。flink 提供了 2 中实现：zookeepr 和 kubernetes
+
+```
+HighAvailabilityOptions#HA_MODE
+HighAvailabilityOptions#HA_CLUSTER_ID
+HighAvailabilityOptions#HA_STORAGE_PATH
+```
+
+文档链接：
+
+* [High Availability](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/ha/overview/)
+* [Configuration](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#high-availability)
+
+## State & Fault Tolerance
+
+flink 作为一个有状态的计算引擎，状态存储和轻量级异步快照算法正是实现 Exactly Once 语义的关键。
+
+### state backends
+
+State Backend 有 2 种实现：HashMap 和 RocksDB。其中 RocksDB 支持增量 checkpoint。
+
+* [State Backends](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/ops/state/state_backends/#state-backends)
+* [Configuration](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#checkpoints-and-state-backends)
+
+### checkpoint
+
+* [Checkpoints](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/ops/state/checkpoints/#checkpoints)
+* [Configuration](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#checkpoints-and-state-backends)
+* [Checkpointing](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#checkpointing)
+
+### savepoints
+
+* [Savepoints](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/ops/state/savepoints/#savepoints)
+* [state.savepoints.dir](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#state-savepoints-dir)
+
+### restart
+
+* fixeddelay
+* failurerate
+* exponentialdelay
+
+```
+RestartStrategyOptions#RESTART_STRATEGY
+
+RestartStrategyOptions#RESTART_STRATEGY_FIXED_DELAY_ATTEMPTS
+RestartStrategyOptions#RESTART_STRATEGY_FIXED_DELAY_DELAY
+
+RestartStrategyOptions#RESTART_STRATEGY_FAILURE_RATE_MAX_FAILURES_PER_INTERVAL
+RestartStrategyOptions#RESTART_STRATEGY_FAILURE_RATE_FAILURE_RATE_INTERVAL
+RestartStrategyOptions#RESTART_STRATEGY_FAILURE_RATE_DELAY
+
+RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_INITIAL_BACKOFF
+RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_MAX_BACKOFF
+RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_BACKOFF_MULTIPLIER
+RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_BACKOFF_MULTIPLIER
+RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_JITTER_FACTOR
+```
+
+文档链接：
+
+* [Task Failure Recovery](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/ops/state/task_failure_recovery/)
+* [Configuration](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/deployment/config/#fault-tolerance)
 
