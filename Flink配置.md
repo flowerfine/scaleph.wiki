@@ -12,7 +12,7 @@ CoreOptions#FLINK_YARN_CONF_DIR
 CoreOptions#FLINK_HBASE_CONF_DIR
 ```
 
-但是这些配置的定义只是为了自动生成 flink 文档，hadoop 配置环境变量配置只会读取机器上的配置，而不会使用 `CoreOptions#FLINK_HADOOP_CONF_DIR` 配置值。
+但是这些配置的定义只是为了自动生成 flink 文档，hadoop 配置环境变量只会读取机器上的，而不会使用 `CoreOptions#FLINK_HADOOP_CONF_DIR` 配置值。
 
 在 `HadoopUtils#getHadoopConfiguration(org.apache.flink.configuration.Configuration)` 方法实现中，是支持下面 3 个配置项的：
 
