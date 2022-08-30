@@ -25,5 +25,5 @@
    1. [Flink监控](Flink监控)
    1. [安全](安全)
 7. [技术博客](06.技术博客)
-   1. [Seatunnel(incubating)操作手册](08.seatunntl_manual.md)
+   1. [Seatunnel(incubating)操作手册](08.seatunntl_manual)
 8. [FAQ](07.FAQ)
