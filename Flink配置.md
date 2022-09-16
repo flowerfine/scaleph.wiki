@@ -157,6 +157,13 @@ RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_BACKOFF_MULTIPLIER
 RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_JITTER_FACTOR
 ```
 
+### plugins
+#### FileSystem
+Local, HDFS, S3, OSS
+#### metrics
+prometheus
+
+
 文档链接：
 
 * [Task Failure Recovery](https://nightlies.apache.org/flink/flink-docs-release-1.15/docs/ops/state/task_failure_recovery/)
