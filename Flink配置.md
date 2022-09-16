@@ -156,6 +156,9 @@ RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_BACKOFF_MULTIPLIER
 RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_BACKOFF_MULTIPLIER
 RestartStrategyOptions#RESTART_STRATEGY_EXPONENTIAL_DELAY_JITTER_FACTOR
 ```
+### Resource Provider
+#### YARN
+#### Kubernetes
 
 ### plugins
 #### FileSystem
